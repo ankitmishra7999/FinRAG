@@ -208,6 +208,4 @@ This project was developed to address the significant challenge organizations fa
 
 The system was created as part of the CS 6120: Natural Language Processing course, applying advanced NLP techniques to solve real-world information retrieval problems in the financial domain.
 
-## 📧 Contact
 
-For questions or support, please open an issue in the GitHub repository or contact Aatmaj Salunke @aatmajsalunke@yahoo.com
