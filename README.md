@@ -77,7 +77,7 @@ A powerful financial document analysis tool that leverages Retrieval Augmented G
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/aatmaj28/FinRAG.git
+git clone https://github.com/ankitmishra7999/FinRAG.git
 cd FinRAG
 ```
 
